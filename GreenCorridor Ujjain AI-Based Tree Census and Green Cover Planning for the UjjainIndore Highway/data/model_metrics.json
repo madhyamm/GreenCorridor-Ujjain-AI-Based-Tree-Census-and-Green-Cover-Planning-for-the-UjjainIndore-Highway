@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "model_name": "DeepForest 1.3.2 + ResNet50 Classifier (Fine-Tuned)",
+    "validation_tiles": 128,
+    "manually_verified_crowns": 1420,
+    "validation_location": "SH-27 Sanwer-Ninora Section",
+    "survey_platform": "DJI Matrice 300 RTK RGB (50m AGL, GSD ~1.5cm)",
+    "benchmark_date": "2024-11-20"
+  },
+  "overall_quality": {
+    "precision": 0.884,
+    "recall": 0.852,
+    "f1_score": 0.868,
+    "mean_count_error_pct": 5.4,
+    "crown_area_iou": 0.768
+  },
+  "per_class_metrics": {
+    "large round broadleaf": {
+      "precision": 0.92,
+      "recall": 0.9,
+      "f1": 0.91,
+      "sample_count": 510
+    },
+    "palm": {
+      "precision": 0.95,
+      "recall": 0.93,
+      "f1": 0.94,
+      "sample_count": 180
+    },
+    "tall narrow crown": {
+      "precision": 0.87,
+      "recall": 0.84,
+      "f1": 0.85,
+      "sample_count": 290
+    },
+    "sparse crown": {
+      "precision": 0.82,
+      "recall": 0.79,
+      "f1": 0.8,
+      "sample_count": 210
+    },
+    "median shrub/ornamental": {
+      "precision": 0.84,
+      "recall": 0.81,
+      "f1": 0.82,
+      "sample_count": 230
+    }
+  },
+  "transparency_note": "DISCLAIMER: Classes are coarse visual morphotypes derived from nadir drone orthomosaics. Species confirmation and botanical approvals must be certified by MP Forest Department officers before sapling procurement."
+}

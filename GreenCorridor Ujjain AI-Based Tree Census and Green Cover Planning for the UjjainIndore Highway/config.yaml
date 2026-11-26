@@ -1,0 +1,7 @@
+# GreenCorridor Ujjain Configuration
+DATA_ROOT: "C:\\Users\\asus\\Downloads\\UJJAIN"
+PROCESSED_DIR: "data/processed"
+INVENTORY_CSV: "data/processed/inventory.csv"
+ROAD_REF: "SH59"
+ROAD_BBOX: "22.65,75.7,23.25,76.0"
+CENTERLINE_GEOJSON: "data/processed/corridor_centerline.geojson"
